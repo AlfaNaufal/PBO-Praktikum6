@@ -1,0 +1,28 @@
+//********************************************************************
+//  Paint.java       Author: Lewis/Loftus
+//
+//  Represents a type of paint that has a coverage area.
+//********************************************************************
+
+public class Paint
+{
+   private double coverage;  // number of square feet per gallon
+
+   //-----------------------------------------------------------------
+   //  Sets up the paint object.
+   //-----------------------------------------------------------------
+   public Paint(double c)
+   {
+      coverage = c;
+   }
+
+   //-----------------------------------------------------------------
+   //  Returns the amount of paint (number of gallons) needed to paint
+   //  the shape given as the parameter.
+   //-----------------------------------------------------------------
+   public double amount(Shape s)
+   {
+      System.out.println("Computing amount for " + s);
+      return s.area() / coverage;
+   }
+}
